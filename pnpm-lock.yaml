@@ -15,8 +15,8 @@ importers:
         specifier: ^2.14.157
         version: 2.14.158
       animejs:
-        specifier: ^3.2.1
-        version: 3.2.2
+        specifier: ^4.2.1
+        version: 4.2.1
       fslightbox:
         specifier: ^3.6.1
         version: 3.6.1
@@ -1207,6 +1207,9 @@ packages:
 
   animejs@3.2.2:
     resolution: {integrity: sha512-Ao95qWLpDPXXM+WrmwcKbl6uNlC5tjnowlaRYtuVDHHoygjtIPfDUoK9NthrlZsQSKjZXlmji2TrBUAVbiH0LQ==}
+
+  animejs@4.2.1:
+    resolution: {integrity: sha512-KHtQ1fC89wc9Lsaos9hmadyr8FUenxUnaOfpK8Lr8oAVtu2KUzTwBcaHtfwNOnNdZbgQVQCEdy3KKqawerDutQ==}
 
   ansi-regex@5.0.1:
     resolution: {integrity: sha512-quJQXlTSUGL2LH9SUXo8VwsY4soanhgo6LNSm84E1LBcE8s3O0wpdiRzyR9z/ZZJMlMWv37qOOb9pdJlMUEKFQ==}
@@ -4078,6 +4081,8 @@ snapshots:
       - '@types/dlv'
 
   animejs@3.2.2: {}
+
+  animejs@4.2.1: {}
 
   ansi-regex@5.0.1: {}
 
